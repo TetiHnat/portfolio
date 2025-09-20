@@ -1,0 +1,119 @@
+div {
+    background-color: #e8f992;
+    }
+
+h1 {
+    text-align:center;
+    color:rgb(15, 185, 89); 
+    font-family: Georgia;}
+table { border-collapse: separate;
+    width: 600px;
+    border-spacing: 0;
+    border: 3px  solid blue;
+      }
+td { 
+      border: 1px solid rgb(0, 140, 0);}
+tr {text-align: center;
+          color: rgb(3, 3, 86);
+        }
+a.a {
+    list-style-type: circle; 
+    color: rgb(9, 65, 9);
+  }
+
+img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+  }
+.banner {
+    width: 100%;
+    height: 300px;
+    /* background-image: url("images/banner.jpg"); */
+    background-size: cover;
+    background-position: center;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+    color: rgb(223, 236, 149);
+    font-size: 2em;
+    text-shadow: 2px 2px 5px black;    
+  }
+  .main-image {
+    display: block;
+    margin: 0 auto;
+    width: 520px;
+    height: auto;
+  }
+  .right-stack {
+    position: absolute;
+    top: 40%;
+    right: 50px;
+    /* transform: translateY(-50%); */
+    width: 200px;
+  }
+  .right-stack .stack {
+    position: absolute;
+    width: 90%;
+    opacity: 0.9;
+  }
+  .right-stack .overlay1 {
+    top: 0;
+    left: 0;
+    z-index: 1;
+  }
+  .right-stack .overlay2 {
+    top: 180px;
+    right: 120px;
+    z-index: 2;
+  }
+  .right-stack .overlay3 {
+    top: 300px;
+    right: 220px;
+    z-index: 3;
+  }
+
+  .cake-container {
+    position: relative;
+    width: 500px;
+    margin: 0 auto;
+    
+  }
+  .cake-container .main-image {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+ 
+  .candle {
+    position: absolute;
+    bottom: 320px;
+    /* left: 50px; */
+    width: 10px;
+    height: 100px;
+    background-color: red;
+    border-radius: 2px;
+  }
+  
+  .candle::after {
+    content: '';
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 10px;
+    height: 20px;
+    background: radial-gradient(circle, yellow 0%, orange 70%, transparent 100%);
+    border-radius: 50%;
+    animation: flame 0.5s infinite alternate;
+  }
+  @keyframes flame {
+    0% { transform: translateX(-50%) scale(1); opacity: 1; }
+    100% { transform: translateX(-50%) scale(1.2); opacity: 0.8; }
+  }
+
+  button{
+    width: 20%; height: 30px;
+  }
